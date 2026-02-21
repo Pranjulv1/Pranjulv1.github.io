@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexulon-AI | Pranjul Vishwakarma</title>
+    <style>
+        :root { --bg-color: #0f172a; --text-color: #e2e8f0; --accent-color: #38bdf8; --card-bg: #1e293b; --border-color: #334155; }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: var(--bg-color); color: var(--text-color); line-height: 1.6; }
+        .container { max-width: 800px; margin: 50px auto; padding: 0 20px; }
+        
+        .back-link { display: inline-block; margin-bottom: 30px; color: var(--accent-color); text-decoration: none; font-size: 1.1rem; transition: transform 0.3s; }
+        .back-link:hover { transform: translateX(-5px); }
+        
+        h1 { font-size: 3rem; color: var(--accent-color); margin-bottom: 10px; }
+        .subtitle { color: #94a3b8; font-size: 1.2rem; margin-bottom: 30px; }
+        
+        .content-card { background-color: var(--card-bg); padding: 40px; border-radius: 8px; border: 1px solid var(--border-color); }
+        .content-card h3 { margin-top: 25px; margin-bottom: 15px; color: var(--accent-color); }
+        .content-card ul { margin-left: 20px; margin-bottom: 20px; color: #cbd5e1; }
+        .content-card li { margin-bottom: 10px; }
+        
+        .github-btn { display: inline-block; margin-top: 20px; padding: 12px 24px; background-color: var(--accent-color); color: var(--bg-color); text-decoration: none; font-weight: bold; border-radius: 5px; transition: background-color 0.3s, transform 0.3s; }
+        .github-btn:hover { background-color: #0ea5e9; transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-link">← Back to Portfolio</a>
+        
+        <h1>Nexulon-AI</h1>
+        <p class="subtitle">Autonomous SRE Agent | Lead Developer (Dec 2025 - Jan 2026)</p>
+        
+        <div class="content-card">
+            <p>Nexulon-AI is a Tier-3 Autonomous Site Reliability Engineering (SRE) Agent engineered to handle system observability and automated error remediation.</p>
+            
+            <h3>Key Accomplishments</h3>
+            <ul>
+                <li>Accomplished autonomous system monitoring, detected via real-time process failures, by developing a "Split-Brain" architecture featuring an API Server and Background Satellite Worker.</li>
+                <li>Enabled intelligent error remediation and automated root-cause analysis by implementing LLM function calling via Google Vertex AI to interpret Python tracebacks.</li>
+                <li>Achieved high-concurrency performance and optimized resource allocation by integrating asynchronous FastAPI backends alongside Psutil for deep system observability.</li>
+            </ul>
+
+            <h3>Technology Stack</h3>
+            <p>Python 3.10+, FastAPI, Google Vertex AI (Gemini 2.5 Flash), Psutil, asynchronous programming.</p>
+
+            <a href="https://github.com/Pranjulv1" target="_blank" class="github-btn">View Code on GitHub</a>
+        </div>
+    </div>
+</body>
+</html>
