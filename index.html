@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pranjul Vishwakarma | Portfolio</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --text-color: #e2e8f0;
+            --accent-color: #38bdf8;
+            --card-bg: #1e293b;
+            --border-color: #334155;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- Animations --- */
+        @keyframes fadeUp {
+            0% { opacity: 0; transform: translateY(40px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes pulseGlow {
+            0% { text-shadow: 0 0 5px rgba(56, 189, 248, 0.2); }
+            50% { text-shadow: 0 0 20px rgba(56, 189, 248, 0.8); }
+            100% { text-shadow: 0 0 5px rgba(56, 189, 248, 0.2); }
+        }
+
+        .animate-up {
+            animation: fadeUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            opacity: 0;
+        }
+
+        .delay-1 { animation-delay: 0.2s; }
+        .delay-2 { animation-delay: 0.5s; }
+        .delay-3 { animation-delay: 0.8s; }
+        .delay-4 { animation-delay: 1.1s; }
+
+        /* Header / Hero Section */
+        header {
+            padding: 100px 0 50px;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        header h1 {
+            font-size: 3.5rem;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+            animation: pulseGlow 3s infinite;
+        }
+
+        header h2 {
+            font-size: 1.5rem;
+            font-weight: 400;
+            margin-bottom: 20px;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .contact-info a {
+            color: var(--text-color);
+            text-decoration: none;
+            transition: color 0.3s ease, transform 0.3s ease;
+            display: inline-block;
+        }
+
+        .contact-info a:hover {
+            color: var(--accent-color);
+            transform: translateY(-3px);
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        section h3 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: var(--accent-color);
+            position: relative;
+            display: inline-block;
+        }
+
+        section h3::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            left: 0;
+            background-color: var(--accent-color);
+            transition: width 0.4s ease;
+        }
+
+        section:hover h3::after {
+            width: 100%;
+        }
+
+        /* Projects Grid */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+            transition: all 0.4s ease;
+            cursor: pointer;
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            border-color: var(--accent-color);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        .project-card h4 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+        }
+
+        .project-card p {
+            margin-bottom: 15px;
+            color: #94a3b8;
+        }
+
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .tag {
+            background-color: var(--bg-color);
+            color: var(--accent-color);
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            border: 1px solid var(--border-color);
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .project-card:hover .tag {
+            background-color: var(--accent-color);
+            color: var(--bg-color);
+        }
+
+        /* Skills Section */
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .skill-item {
+            background-color: var(--card-bg);
+            padding: 10px 20px;
+            border-radius: 5px;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+
+        .skill-item:hover {
+            transform: translateY(-5px);
+            border-color: var(--accent-color);
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="animate-up">
+            <h1>Pranjul Vishwakarma</h1>
+            <h2>B.Tech Computer Science | Cloud & Cybersecurity Enthusiast</h2>
+            <div class="contact-info">
+                <span>📍 Kanpur, UP, India</span>
+                <a href="mailto:vishwakarmpranjul@gmail.com">✉️ vishwakarmpranjul@gmail.com</a>
+                <a href="https://linkedin.com/in/pranjul-va" target="_blank">🔗 LinkedIn</a>
+                <a href="https://github.com/Pranjulv1" target="_blank">💻 GitHub</a>
+            </div>
+        </header>
+
+        <section id="about" class="animate-up delay-1">
+            <h3>About Me</h3>
+            <p>I am a Computer Science student with a strong focus on building resilient software and exploring the intersections of cloud computing, cybersecurity, and data analytics. I enjoy tackling complex backend challenges, understanding deep networking concepts, and developing automation tools that solve real-world problems.</p>
+        </section>
+
+        <section id="projects" class="animate-up delay-2">
+            <h3>Featured Projects</h3>
+            <div class="project-grid">
+                
+                <div class="project-card">
+                    <h4>Nexulon-AI</h4>
+                    <p>A Tier-3 Autonomous SRE Agent using a "Split-Brain" architecture. The system features a "Mission Control" brain powered by FastAPI and Google Vertex AI for cognitive reasoning, paired with a "Satellite" body using Python psutil for low-level OS automation, real-time telemetry, and auto-healing.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">FastAPI</span>
+                        <span class="tag">Google Vertex AI</span>
+                        <span class="tag">SRE</span>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h4>Face Recognition Security System</h4>
+                    <p>An automated biometric application utilizing real-time video stream processing and high-accuracy face matching. Achieved optimized numerical data processing and dynamic tracking by combining face recognition libraries with statistical algorithms.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">OpenCV</span>
+                        <span class="tag">NumPy</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="skills" class="animate-up delay-3">
+            <h3>Technical Skills & Certifications</h3>
+            <div class="skills-container">
+                <span class="skill-item">Python, C, C++, SQL</span>
+                <span class="skill-item">Cloud Computing (GCP)</span>
+                <span class="skill-item">Docker & Linux</span>
+                <span class="skill-item">Cybersecurity</span>
+                <span class="skill-item">OpenCV & NumPy</span>
+                <span class="skill-item">Google Analytics</span>
+                <span class="skill-item">Data Visualization</span>
+            </div>
+        </section>
+
+        <section id="education" class="animate-up delay-4">
+            <h3>Education</h3>
+            <div class="project-card">
+                <h4>Bachelor of Technology in Computer Science</h4>
+                <p><strong>Institution:</strong> Maharana Institute of Professional Studies, Kanpur</p>
+                <p><strong>Expected Graduation:</strong> 2027</p>
+            </div>
+        </section>
+
+        <footer class="animate-up delay-4">
+            <p>Currently open to internships and collaborative projects.</p>
+            <p style="margin-top: 10px;">&copy; 2026 Pranjul Vishwakarma</p>
+        </footer>
+    </div>
+
+</body>
+</html>
